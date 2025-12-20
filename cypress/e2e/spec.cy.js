@@ -1,4 +1,4 @@
-describe('Prueba tecnica en sistema OrangeHRM - modulo login', () => {
+describe('Prueba tecnica en sistema OrangeHRM Demo - modulo login', () => {
 
     it('Login exitoso (Happy Path)', () => {
         cy.fixture("users").then((users) => {
